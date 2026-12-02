@@ -1,0 +1,46 @@
+* { box-sizing: border-box; }
+body { font-family: 'Inter', sans-serif; background: #F8FAFC; color: #0F172A; margin: 0; }
+.custom-scroll::-webkit-scrollbar { width: 6px; height: 6px; }
+.custom-scroll::-webkit-scrollbar-track { background: #F1F5F9; }
+.custom-scroll::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 9999px; }
+.custom-scroll::-webkit-scrollbar-thumb:hover { background: #94A3B8; }
+
+.filter-control { display:block; width:100%; margin-top:6px; padding:10px 11px; border:1px solid #CBD5E1; border-radius:9px; background:#fff; color:#0F172A; font-size:12px; outline:none; }
+.filter-control:focus { border-color:#0F766E; box-shadow:0 0 0 3px rgba(15,118,110,.10); }
+.check-control { display:flex; align-items:center; gap:9px; align-self:end; padding:11px 0; color:#475569; font-size:12px; font-weight:600; }
+.check-control input { accent-color:#0F766E; width:15px; height:15px; }
+.field-label { display:block; font-size:11px; color:#64748B; font-weight:700; }
+.primary-button { background:#0F766E; color:white; border-radius:9px; padding:10px 14px; font-size:12px; font-weight:800; cursor:pointer; }
+.primary-button:hover { background:#115E59; }
+.secondary-button { background:#F1F5F9; color:#334155; border:1px solid #CBD5E1; border-radius:9px; padding:9px 13px; font-size:12px; font-weight:700; }
+.bill-summary { background:#F8FAFC; border:1px solid #E2E8F0; border-radius:12px; padding:12px; }
+#gis-map-container { position:relative; width:100%; height:490px; background:#E2E8F0; overflow:hidden; isolation:isolate; }
+#main-leaflet-map { width:100%; height:100%; min-height:420px; z-index:1; }
+.leaflet-container { width:100%; height:100%; font-family:'Inter',sans-serif; background:#E2E8F0; z-index:1; }
+.leaflet-control-attribution { font-size:9px; background:rgba(255,255,255,.85); }
+.leaflet-popup-content-wrapper { border-radius:12px; }
+.leaflet-popup-content { margin:12px 15px; font-size:12px; line-height:1.6; }
+.map-legend { position:absolute; top:12px; right:12px; z-index:500; background:rgba(255,255,255,.96); border:1px solid #E2E8F0; border-radius:12px; padding:12px; box-shadow:0 3px 12px #0f172a1a; font-size:11px; color:#475569; display:grid; gap:7px; }
+.map-legend div { display:flex; align-items:center; gap:7px; }
+.legend-dot { width:10px; height:10px; display:inline-block; border-radius:50%; }
+.legend-dot.low { background:#0F766E; } .legend-dot.moderate { background:#D97706; } .legend-dot.occupied { background:#64748B; }
+.map-tip { position:absolute; z-index:500; bottom:12px; left:12px; right:12px; padding:11px 14px; display:flex; justify-content:space-between; align-items:center; gap:10px; border:1px solid #E2E8F0; border-radius:12px; background:rgba(255,255,255,.96); box-shadow:0 3px 12px #0f172a1a; color:#475569; font-size:11px; }
+.map-tip button { color:#0F766E; font-weight:800; white-space:nowrap; }
+.property-price-marker { background:transparent; border:0; }
+.price-marker-content { display:flex; flex-direction:column; align-items:center; width:max-content; transform:translateX(-50%); }
+.price-marker-label { padding:6px 12px; border:2px solid white; border-radius:20px; color:white; font-size:11px; font-weight:800; white-space:nowrap; box-shadow:0 3px 8px #0f172a40; }
+.price-marker-dot { width:13px; height:13px; border:3px solid white; border-radius:50%; margin-top:3px; box-shadow:0 2px 5px #0003; }
+.low-risk .price-marker-label,.low-risk .price-marker-dot { background:#0F766E; }
+.moderate-risk .price-marker-label,.moderate-risk .price-marker-dot { background:#D97706; }
+.occupied .price-marker-label,.occupied .price-marker-dot { background:#64748B; }
+.price-marker-content:hover { filter:brightness(1.12); }
+.modal-overlay { position:fixed; inset:0; z-index:1500; background:rgba(15,23,42,.65); padding:20px; overflow-y:auto; align-items:center; justify-content:center; }
+.modal-overlay:not(.hidden) { display:flex; }
+.modal-panel { width:100%; max-width:1050px; max-height:calc(100vh - 40px); overflow-y:auto; background:white; border-radius:18px; padding:22px; box-shadow:0 20px 60px #0004; }
+.modal-close { width:32px; height:32px; border-radius:9px; background:#F1F5F9; color:#475569; font-weight:800; }
+#modal-leaflet-map { width:100%; height:250px; min-height:250px; border-radius:12px; overflow:hidden; background:#E2E8F0; }
+.badge { display:inline-block; padding:5px 9px; border-radius:999px; background:#F1F5F9; color:#334155; font-size:10px; font-weight:800; }
+.rental-card { display:flex; flex-direction:column; overflow:hidden; border:1px solid #E2E8F0; border-radius:16px; background:white; box-shadow:0 1px 3px #0f172a0d; }
+.rental-card img { width:100%; height:155px; object-fit:cover; background:#E2E8F0; }
+.toast { background:#0F172A; color:white; padding:12px 15px; border:1px solid #334155; border-radius:11px; box-shadow:0 8px 25px #0003; font-size:12px; font-weight:600; }
+@media (max-width:640px) { #gis-map-container { height:420px; } .map-legend { top:8px; right:8px; padding:9px; font-size:10px; } .map-tip { left:8px; right:8px; bottom:8px; padding:9px; font-size:10px; } .modal-overlay { padding:8px; } .modal-panel { padding:15px; max-height:calc(100vh - 16px); } #modal-leaflet-map { height:220px; min-height:220px; } }
