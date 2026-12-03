@@ -14,10 +14,10 @@ const propertiesData = [
 
 // 2. SAMPLE LANDLORD / TENANT DATA
 const landlordTenants = [
-  { room:"Room 101", tenant:"Jessa Mae Polinar", origin:"Bayugan City, Agusan del Sur", affiliation:"CSU Ampayon (BS Forestry)", emergency:"0917-442-8910 (Mother)", rent:2200, prevKwh:1420, currKwh:1468, prevWater:84, currWater:88, status:"Pending Bill" },
-  { room:"Room 102", tenant:"Mark Anthony Cuartero", origin:"Cabadbaran City, Agusan del Norte", affiliation:"CSU Ampayon (BS Civil Eng.)", emergency:"0928-901-3341 (Father)", rent:2200, prevKwh:2110, currKwh:2175, prevWater:112, currWater:117, status:"Pending Bill" },
-  { room:"Room 201", tenant:"Clarisse Joy Magno", origin:"San Francisco, Agusan del Sur", affiliation:"Concentrix Butuan (BPO)", emergency:"0915-773-2094 (Sister)", rent:4500, prevKwh:3050, currKwh:3142, prevWater:64, currWater:69, status:"Pending Bill" },
-  { room:"Room 202", tenant:"Ryan Dave Tupaz", origin:"Surigao City, Surigao del Norte", affiliation:"DPWH Region XIII", emergency:"0939-612-8840 (Spouse)", rent:4500, prevKwh:1890, currKwh:1940, prevWater:51, currWater:55, status:"Paid" }
+  { room:"Room 101", tenant:"Jessa", origin:"Bayugan City, Agusan del Sur", affiliation:"CSU Ampayon (BS Forestry)", emergency:"0917-442-8910 (Mother)", rent:2200, prevKwh:1420, currKwh:1468, prevWater:84, currWater:88, status:"Pending Bill" },
+  { room:"Room 102", tenant:"Mark", origin:"Cabadbaran City, Agusan del Norte", affiliation:"CSU Ampayon (BS Civil Eng.)", emergency:"0928-901-3341 (Father)", rent:2200, prevKwh:2110, currKwh:2175, prevWater:112, currWater:117, status:"Pending Bill" },
+  { room:"Room 201", tenant:"Charis", origin:"San Francisco, Agusan del Sur", affiliation:"Concentrix Butuan (BPO)", emergency:"0915-773-2094 (Sister)", rent:4500, prevKwh:3050, currKwh:3142, prevWater:64, currWater:69, status:"Pending Bill" },
+  { room:"Room 202", tenant:"Ryan", origin:"Surigao City, Surigao del Norte", affiliation:"DPWH Region XIII", emergency:"0939-612-8840 (Spouse)", rent:4500, prevKwh:1890, currKwh:1940, prevWater:51, currWater:55, status:"Paid" }
 ];
 
 let activeSelectedProperty = null;
